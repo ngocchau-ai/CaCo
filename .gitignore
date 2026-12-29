@@ -1,0 +1,9 @@
+*.gguf
+*.part
+*.log
+*.tmp
+*.pid
+api_token
+token
+.DS_Store
+Thumbs.db
